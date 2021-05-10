@@ -1,0 +1,1 @@
+El usuario puede llamar a la clase (new Expenses) para agregar información adicional, utilizar las herramientas para modificar el contenido y puede ver la lista completa que tiene creada el mismo usuario.
